@@ -101,7 +101,7 @@ namespace AbsoluteZero {
         }
 
         /// <summary>
-        /// Resets the player. 
+        /// Reset the player. 
         /// </summary>
         public void Reset() {
             _initialSquare = Position.InvalidSquare;
